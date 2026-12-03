@@ -1,0 +1,14 @@
+<Project>
+  <!--
+    File này được MSBuild tự động áp dụng cho MỌI project (.csproj) nằm bên dưới thư mục này.
+    Nhờ vậy ta không phải lặp lại các cấu hình chung trong từng project.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <!-- Biến warning thành lỗi để giữ code sạch ngay từ đầu -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>
