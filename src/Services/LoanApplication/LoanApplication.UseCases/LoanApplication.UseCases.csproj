@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\LoanApplication.Core\LoanApplication.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,2 +1,13 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/LoanApplication/">
+    <Project Path="src/Services/LoanApplication/LoanApplication.Core/LoanApplication.Core.csproj" />
+    <Project Path="src/Services/LoanApplication/LoanApplication.Infrastructure/LoanApplication.Infrastructure.csproj" />
+    <Project Path="src/Services/LoanApplication/LoanApplication.UseCases/LoanApplication.UseCases.csproj" />
+    <Project Path="src/Services/LoanApplication/LoanApplication.Web/LoanApplication.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LoanApplication.UnitTests/LoanApplication.UnitTests.csproj" />
+  </Folder>
 </Solution>

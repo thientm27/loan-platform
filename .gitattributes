@@ -1,0 +1,5 @@
+# Git tự chuẩn hóa ký tự xuống dòng: lưu trong repo là LF, checkout ra theo hệ điều hành.
+* text=auto
+
+# Script shell phải giữ LF, nếu không sẽ lỗi khi chạy trong container Linux.
+*.sh text eol=lf

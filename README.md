@@ -19,4 +19,8 @@ loan-platform/
 
 ## Status
 
-🚧 Phase 1 – repository skeleton.
+🚧 Phase 2 – Loan Application Service (Clean Architecture). Domain layer done.
+
+```powershell
+dotnet test
+```
