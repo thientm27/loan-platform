@@ -42,9 +42,23 @@ public class LoanTests
     [InlineData(500_000_000)] // đúng biên trên vẫn hợp lệ
     public void Submit_WithAmountOnBoundary_Succeeds(decimal amount)
     {
-        var loan = ValidLoan(amount: amount);
+        var loan = ValidLoan(income: 25_000_000m, amount: amount);
 
         Assert.Equal(amount, loan.Amount);
+    }
+
+    [Fact]
+    public void Submit_WithAmountAboveTwentyTimesMonthlyIncome_Throws()
+    {
+        Assert.Throws<DomainException>(() => ValidLoan(income: 20_000_000m, amount: 400_000_001m));
+    }
+
+    [Fact]
+    public void Submit_WithAmountEqualToTwentyTimesMonthlyIncome_Succeeds()
+    {
+        var loan = ValidLoan(income: 20_000_000m, amount: 400_000_000m);
+
+        Assert.Equal(400_000_000m, loan.Amount);
     }
 
     [Theory]

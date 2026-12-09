@@ -52,6 +52,9 @@ public sealed class Loan
         if (amount is < MinAmount or > MaxAmount)
             throw new DomainException($"Amount must be between {MinAmount:N0} and {MaxAmount:N0} VND.");
 
+        if (amount > monthlyIncome * 20)
+            throw new DomainException("Amount must not exceed 20 times monthly income.");
+
         if (termMonths is < MinTermMonths or > MaxTermMonths)
             throw new DomainException($"Term must be between {MinTermMonths} and {MaxTermMonths} months.");
 
